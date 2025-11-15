@@ -1,0 +1,50 @@
+[
+  {
+    "id": "s1",
+    "title": "Sunset Boulevard",
+    "artist": "Aurora Sky",
+    "album": "Evening Lights",
+    "duration": "3:45",
+    "image": "https://picsum.photos/id/237/300/300"
+  },
+  {
+    "id": "s2",
+    "title": "City Nights",
+    "artist": "The Wanderers",
+    "album": "Midnight Drive",
+    "duration": "4:12",
+    "image": "https://picsum.photos/id/1025/300/300"
+  },
+  {
+    "id": "s3",
+    "title": "Ocean Breeze",
+    "artist": "Marina Blue",
+    "album": "Seafoam",
+    "duration": "2:58",
+    "image": "https://picsum.photos/id/1011/300/300"
+  },
+  {
+    "id": "s4",
+    "title": "Starlight",
+    "artist": "Nebula",
+    "album": "Cosmic",
+    "duration": "5:01",
+    "image": "https://picsum.photos/id/1003/300/300"
+  },
+  {
+    "id": "s5",
+    "title": "Morning Coffee",
+    "artist": "Lo-Fi Mornings",
+    "album": "Wakeup",
+    "duration": "3:10",
+    "image": "https://picsum.photos/id/1062/300/300"
+  },
+    {
+    "id": "s6",
+    "title": "เพลงรัก",
+    "artist": "Tree man down",
+    "album": "|||",
+    "duration": "3:10",
+    "image": "https://www.dochord.com/wp-content/uploads/2024/10/Three-Man-Down.webp"
+  }
+]
